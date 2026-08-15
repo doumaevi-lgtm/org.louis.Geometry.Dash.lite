@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.louis.GeometryDashLite</id>
+  
+  <name>Geometry Dash Lite</name>
+  <summary>Jump and fly your way through danger in this rhythm-based platformer!</summary>
+  
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  
+  <description>
+    <p>
+      Jump, fly, and flip your way through dangerous passages and spiky obstacles.
+      A simple one-touch game play that will keep you entertained for hours!
+    </p>
+  </description>
+  
+  <launchable type="desktop-id">org.louis.GeometryDashLite.desktop</launchable>
+  
+  <categories>
+    <category>Game</category>    <category>ArcadeGame</category>
+  </categories>
+  
+  <content_rating type="oars-1.1" />
+</component>
