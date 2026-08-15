@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Geometry Dash Lite
+Comment=Geometry Dash Lite Game
+Exec=/usr/bin/geometry-dash
+Icon=/opt/geometry-dash/resources/app/icon.png
+Terminal=false
+Type=Application
+Categories=Game;
